@@ -6,6 +6,10 @@
 
 <a href="https://ibb.co/xDV4BVc"><img src="https://i.ibb.co/FKGPyGf/splash-page.png" alt="splash-page" border="0"></a>
 
+### Profile Page:
+
+<a href="https://ibb.co/t4jqS7g"><img src="https://i.ibb.co/mGZ9mLk/profile-page.png" alt="profile-page" border="0"></a>
+
 ## Splash/Home Page
 
 `GET /`
