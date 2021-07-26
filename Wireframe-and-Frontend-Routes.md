@@ -1,5 +1,11 @@
 # Front End Routes
 
+## Wire Frames
+
+### Splash Page:
+
+<a href="https://ibb.co/xDV4BVc"><img src="https://i.ibb.co/FKGPyGf/splash-page.png" alt="splash-page" border="0"></a>
+
 ## Splash/Home Page
 
 `GET /`
