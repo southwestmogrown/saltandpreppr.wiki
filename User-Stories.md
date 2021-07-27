@@ -25,15 +25,23 @@
   * Be redirected to my profile when I click on the icon
   * See a list of ingredients that can be created, updated, and deleted
   * See a list of recipes that can be created, updated, and deleted
+  * See my meal plans
+## Ingredients
+* As a LOGGED IN USER, I can view a list of my saved ingredients.
+  * See a section located under the navbar which displays all of my saved ingredients.
+  * Can add, edit, or delete an ingredient
+## Recipes
 * As a LOGGED IN USER, I can view a list of my saved recipes.
-  * See a section located under the navbar which displays all of my saved recipes
+  * See a section located under the navbar which displays all of my saved recipes.
   * Be able to click each individual recipe and view the utensils I need, ingredients, and instructions.
-* As a LOGGED IN USER, I can individually view my recipes.
+  * Be able to add, edit, or delete an individual recipe.
+## Meal Plans
 * As a LOGGED IN USER, I can create a meal plan.
-  * I can add meals to a weekly meal plan
-  * I can edit my meal plan
-  * I can remove recipes from my meal plan
-  * I can delete my meal plan
+  * I can add meals to a weekly meal plan.
+  * I can edit my meal plan.
+  * I can remove recipes from my meal plan.
+  * I can delete my meal plan.
+  * When I mark a meal as 'complete' the associated recipes will be removed from my ingredients list.
 ## Search Recipes
 * As a LOGGED IN USER, I can use the search bar to search for specific recipes
   * I can search for recipes by name or by ingredients on hand
