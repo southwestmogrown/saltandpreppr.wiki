@@ -1,4 +1,4 @@
-<a href="https://ibb.co/KGJg3q7"><img src="https://i.ibb.co/wLfqxWC/saltnprepprdb.png" alt="saltnprepprdb" border="0"></a>
+<a href="https://ibb.co/pXCwzHP"><img src="https://i.ibb.co/PCBjh2Y/saltnprepprdb.png" alt="saltnprepprdb" border="0"></a>
 
 # Backend Routes
 
