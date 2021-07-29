@@ -52,23 +52,23 @@
 
 ## Ingredients
 
-`GET /api/users/:id/ingredients`
+`GET /api/users/:id/recipes/:id/ingredients`
 
 - Returns the information for all ingredients associated with the user
 
-`GET /api/users/:id/ingredients/:id`
+`GET /api/users/:id/recipes/:id/ingredients/:id`
 
 - Returns the information for a specific ingredient
 
-`POST /api/users/:id/ingredients`
+`POST /api/users/:id/recipes/:id/ingredients/:id`
 
 - Creates a new ingredient
 
-`PATCH /api/users/:id/ingredients/:id`
+`PATCH /api/users/:id/recipes/:id/ingredients/:id`
 
 - Allows a user to edit a specific ingredient
 
-`DELETE /api/users/:id/ingredients/:id`
+`DELETE /api/users/:id/recipes/:id/ingredients/:id`
 
 - Deletes an ingredient
 
